@@ -159,8 +159,6 @@ The dashboard includes slicers for:
 - Education
 - Property Area
 - Married
-- Self Employed
-- Credit Risk
 
 These filters allow users to interactively explore different applicant segments.
 
